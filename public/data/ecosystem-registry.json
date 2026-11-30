@@ -5,8 +5,8 @@
     "url": "https://github.com/Assessment-Models",
     "pages_url": "https://assessment-models.github.io"
   },
-  "generated_at": "2026-11-29T20:02:09Z",
-  "content_sha256": "10f0ad0d723e9bbe8dc9f07faead9ab443995fd5734cad02c03a6b828af09cdc",
+  "generated_at": "2026-11-30T06:44:49Z",
+  "content_sha256": "2d71885b347a79b6568d1e0b8b0f924c8ac145e0efcd79a0b7dcd8f0e7416c1d",
   "summary": {
     "total_artifacts": 21,
     "by_layer": {
@@ -78,7 +78,7 @@
       "dimensions": [],
       "conformance_status": "draft",
       "has_manifest": false,
-      "updated_at": "2026-11-23T16:21:25Z"
+      "updated_at": "2026-11-30T00:39:08Z"
     },
     {
       "id": "dea-assessment-modernization",
@@ -344,7 +344,7 @@
       ],
       "conformance_status": "structural",
       "has_manifest": true,
-      "updated_at": "2026-11-23T15:36:03Z"
+      "updated_at": "2026-11-30T00:32:39Z"
     },
     {
       "id": "maturity-model-digital-transformation",
@@ -396,7 +396,7 @@
       ],
       "conformance_status": "structural",
       "has_manifest": true,
-      "updated_at": "2026-11-23T16:04:49Z"
+      "updated_at": "2026-11-30T00:32:52Z"
     },
     {
       "id": "maturity-model-digital-transformation-operationalized",
@@ -432,7 +432,7 @@
       ],
       "conformance_status": "structural",
       "has_manifest": true,
-      "updated_at": "2026-11-23T15:38:24Z"
+      "updated_at": "2026-11-30T00:32:56Z"
     },
     {
       "id": "maturity-model-modernization",
@@ -464,7 +464,7 @@
       ],
       "conformance_status": "structural",
       "has_manifest": true,
-      "updated_at": "2026-11-23T15:38:48Z"
+      "updated_at": "2026-11-30T00:33:01Z"
     },
     {
       "id": "maturity-model-operations",
@@ -501,7 +501,7 @@
       ],
       "conformance_status": "structural",
       "has_manifest": true,
-      "updated_at": "2026-11-23T15:35:30Z"
+      "updated_at": "2026-11-30T00:33:44Z"
     },
     {
       "id": "maturity-model-services-delivery",
@@ -534,7 +534,7 @@
       ],
       "conformance_status": "structural",
       "has_manifest": true,
-      "updated_at": "2026-11-23T15:37:18Z"
+      "updated_at": "2026-11-30T00:32:43Z"
     },
     {
       "id": "maturity-model-standard",
@@ -593,7 +593,7 @@
       ],
       "conformance_status": "structural",
       "has_manifest": true,
-      "updated_at": "2026-11-23T15:37:43Z"
+      "updated_at": "2026-11-30T00:32:48Z"
     },
     {
       "id": "maturity-model-template",

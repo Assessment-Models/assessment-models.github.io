@@ -5,22 +5,20 @@
     "url": "https://github.com/Assessment-Models",
     "pages_url": "https://assessment-models.github.io"
   },
-  "generated_at": "2026-12-02T01:29:22Z",
-  "content_sha256": "7a28902fef4cc4babf7ee41d7670269da1bc6ba57c314a698839b62154f1e2fb",
+  "generated_at": "2026-12-03T06:30:34Z",
+  "content_sha256": "d97458e13ea24f84d433ed5c5b0d4280d3621c00efc297d18e28c2409aa1a120",
   "summary": {
-    "total_artifacts": 21,
+    "total_artifacts": 19,
     "by_layer": {
       "governance": 1,
       "maturity-model": 10,
       "assessment-model": 4,
       "shared-capability": 4,
-      "integration": 1,
-      "reference-blueprint": 1
+      "integration": 0,
+      "reference-blueprint": 0
     },
     "standards": [
       "AM-MODEL-REPOSITORY-STANDARD",
-      "Apache-2.0",
-      "DERA-L1",
       "ISO/IEC-33002",
       "MECE",
       "MECE-STRICT",
@@ -620,80 +618,6 @@
       "conformance_status": "draft",
       "has_manifest": false,
       "updated_at": "2026-11-23T08:52:32Z"
-    },
-    {
-      "id": "dea-metamodel",
-      "name": "dea-metamodel",
-      "full_name": "technehub-labs/dea-metamodel",
-      "owner_type": "partner-ecosystem",
-      "layer": "integration",
-      "architectural_concern": "Model Ecosystem Integration Architecture",
-      "description": "Digital Enterprise Architecture Metamodel: canonical entity definitions, relationships, and schemas for all DEA catalog repositories.",
-      "readme_excerpt": "> Canonical entity definitions, relationships, and schemas for all DEA catalog repositories. The Open DEA Metamodel (OpenDEAM) is the foundation layer for the TechneHub Labs Enterprise Architecture space. Every entity, relationship, and attribute used across all dea-catalog-\u2026",
-      "html_url": "https://github.com/technehub-labs/dea-metamodel",
-      "default_branch": "main",
-      "version": "v1.0.0",
-      "license": "Apache-2.0",
-      "primary_language": "Python",
-      "topics": [
-        "architecture",
-        "artificial-intelligence",
-        "business-analysis",
-        "business-architecture",
-        "business-automation",
-        "business-capability-platform",
-        "business-intelligence",
-        "business-transformation",
-        "digital",
-        "digital-enterprise",
-        "digital-transformation-strategy",
-        "enterprise-ai",
-        "enterprise-architecture",
-        "enterprise-business-architecture",
-        "enterprise-business-integration",
-        "enterprise-services",
-        "intent",
-        "intent-based",
-        "modernization"
-      ],
-      "standards_alignment": [
-        "OpenDEA"
-      ],
-      "locales": [
-        "en"
-      ],
-      "dimensions": [],
-      "conformance_status": "external-aligned",
-      "has_manifest": false,
-      "updated_at": "2026-11-30T11:33:16Z"
-    },
-    {
-      "id": "dea-catalog-reference-architecture",
-      "name": "dea-catalog-reference-architecture",
-      "full_name": "technehub-labs/dea-catalog-reference-architecture",
-      "owner_type": "partner-ecosystem",
-      "layer": "reference-blueprint",
-      "architectural_concern": "Model Ecosystem Integration Architecture",
-      "description": "Digital Enterprise Reference Architecture - canonical reference model assembling all DEA framework layers into a practical delivery blueprint.",
-      "readme_excerpt": "> Canonical reference model assembling the full TechNeHub Labs DEA framework into a practical enterprise delivery blueprint. The Digital Enterprise Reference Architecture (DERA) is the synthesising L1 catalog that assembles all other DEA framework catalogs into a coherent,\u2026",
-      "html_url": "https://github.com/technehub-labs/dea-catalog-reference-architecture",
-      "default_branch": "main",
-      "version": "v0.1.0-draft",
-      "license": "Apache-2.0",
-      "primary_language": "Markdown / YAML",
-      "topics": [],
-      "standards_alignment": [
-        "Apache-2.0",
-        "DERA-L1",
-        "OpenDEA"
-      ],
-      "locales": [
-        "en"
-      ],
-      "dimensions": [],
-      "conformance_status": "external-aligned",
-      "has_manifest": false,
-      "updated_at": "2026-08-16T13:51:44Z"
     }
   ],
   "touchpoints": [
@@ -950,149 +874,6 @@
   ],
   "handshakes": [
     {
-      "id": "hs-scale-contract-modernization",
-      "label": "Modernization Scale Contract Handshake",
-      "kind": "handshake",
-      "from_station_id": "maturity-model-modernization",
-      "to_station_id": "dea-metamodel",
-      "line_id": "integration",
-      "direction": "unidirectional",
-      "contract_summary": "Pins the maturity-scale-contract (CR-AM-11 \u00a715) against the published dea-metamodel suite: scoring is anchored to the canonical dea:maturity-bands-v2 five-level scale (L-0..L-4) and resolved by the reusable Level 2 conformance workflow against the pinned release.",
-      "compatibility": "^1.0"
-    },
-    {
-      "id": "hs-scale-contract-services-delivery",
-      "label": "Services Delivery Scale Contract Handshake",
-      "kind": "handshake",
-      "from_station_id": "maturity-model-services-delivery",
-      "to_station_id": "dea-metamodel",
-      "line_id": "integration",
-      "direction": "unidirectional",
-      "contract_summary": "Pins the maturity-scale-contract (CR-AM-11 \u00a715) against the published dea-metamodel suite: scoring is anchored to the canonical dea:maturity-bands-v2 five-level scale (L-0..L-4) and resolved by the reusable Level 2 conformance workflow against the pinned release.",
-      "compatibility": "^1.0"
-    },
-    {
-      "id": "hs-scale-contract-operations",
-      "label": "Operations Scale Contract Handshake",
-      "kind": "handshake",
-      "from_station_id": "maturity-model-operations",
-      "to_station_id": "dea-metamodel",
-      "line_id": "integration",
-      "direction": "unidirectional",
-      "contract_summary": "Pins the maturity-scale-contract (CR-AM-11 \u00a715) against the published dea-metamodel suite: scoring is anchored to the canonical dea:maturity-bands-v2 five-level scale (L-0..L-4) and resolved by the reusable Level 2 conformance workflow against the pinned release.",
-      "compatibility": "^1.0"
-    },
-    {
-      "id": "hs-scale-contract-technology",
-      "label": "Technology Scale Contract Handshake",
-      "kind": "handshake",
-      "from_station_id": "maturity-model-technology",
-      "to_station_id": "dea-metamodel",
-      "line_id": "integration",
-      "direction": "unidirectional",
-      "contract_summary": "Pins the maturity-scale-contract (CR-AM-11 \u00a715) against the published dea-metamodel suite: scoring is anchored to the canonical dea:maturity-bands-v2 five-level scale (L-0..L-4) and resolved by the reusable Level 2 conformance workflow against the pinned release.",
-      "compatibility": "^1.0"
-    },
-    {
-      "id": "hs-scale-contract-autonomous-operations",
-      "label": "Autonomous Operations Scale Contract Handshake",
-      "kind": "handshake",
-      "from_station_id": "maturity-model-autonomous-operations",
-      "to_station_id": "dea-metamodel",
-      "line_id": "integration",
-      "direction": "unidirectional",
-      "contract_summary": "Pins maturity-scale-contract@1.0 against the published dea-metamodel contract suite. Autonomous Operations owns the scale instance with L-0 Not Assessed as an unscored sentinel and L-1..L-5 as the five scored capability levels, mapped one-to-one to canonical dea:maturity-bands-v2. The Level 2 workflow validates the handshake against its pinned contract-suite reference.",
-      "compatibility": "^1.0"
-    },
-    {
-      "id": "hs-scale-contract-digital-transformation-operationalized",
-      "label": "Digital Transformation Operationalized Scale Contract Handshake",
-      "kind": "handshake",
-      "from_station_id": "maturity-model-digital-transformation-operationalized",
-      "to_station_id": "dea-metamodel",
-      "line_id": "integration",
-      "direction": "unidirectional",
-      "contract_summary": "Pins the maturity-scale-contract (CR-AM-11 \u00a715) against the published dea-metamodel suite: scoring is anchored to the canonical dea:maturity-bands-v2 five-level scale (L-0..L-4) and resolved by the reusable Level 2 conformance workflow against the pinned release.",
-      "compatibility": "^1.0"
-    },
-    {
-      "id": "hs-scale-contract-digital-transformation",
-      "label": "Digital Transformation Scale Contract Handshake",
-      "kind": "handshake",
-      "from_station_id": "maturity-model-digital-transformation",
-      "to_station_id": "dea-metamodel",
-      "line_id": "integration",
-      "direction": "unidirectional",
-      "contract_summary": "Pins the maturity-scale-contract (CR-AM-11 \u00a715) against the published dea-metamodel suite: the composite model declares all three CI levels on the same repository, resolving contract family and version against the pinned release.",
-      "compatibility": "^1.0"
-    },
-    {
-      "id": "hs-touchpoint-contract",
-      "label": "Touchpoint Contract Handshake",
-      "kind": "handshake",
-      "from_station_id": "maturity-model-operations",
-      "to_station_id": "dea-metamodel",
-      "line_id": "integration",
-      "direction": "unidirectional",
-      "contract_summary": "The Handshake & Touchpoint Model records are declared against maturity-touchpoint-contract v0.1.0-draft, published by the upstream dea-metamodel (issue #213); mirror reciprocity is validated by ecosystem CI.",
-      "compatibility": "^0.1"
-    },
-    {
-      "id": "hs-touchpoint-contract-autonomous-operations",
-      "label": "Autonomous Operations Touchpoint Contract Handshake",
-      "kind": "handshake",
-      "from_station_id": "maturity-model-autonomous-operations",
-      "to_station_id": "dea-metamodel",
-      "line_id": "integration",
-      "direction": "unidirectional",
-      "contract_summary": "Autonomous Operations declares its mirrored touchpoint records against maturity-touchpoint-contract@0.1.0-draft. The manifest's typed touchpoints.declaration exposes the artifact to Level 2 path validation; semantic reciprocity remains a separate ecosystem validation responsibility.",
-      "compatibility": "^0.1"
-    },
-    {
-      "id": "hs-opendea-assessment-metamodel-modernization",
-      "label": "Modernization Metamodel Contract Handshake",
-      "kind": "handshake",
-      "from_station_id": "dea-assessment-modernization",
-      "to_station_id": "dea-metamodel",
-      "line_id": "integration",
-      "direction": "unidirectional",
-      "contract_summary": "Pins the OpenDEA assessment metamodel contract suite (opendea-assessment-metamodel 1.0) for the {name} instrument; resolved by the reusable Level 2 workflow against the pinned dea-metamodel release.",
-      "compatibility": "^1.0"
-    },
-    {
-      "id": "hs-opendea-assessment-metamodel-operations",
-      "label": "Operations Metamodel Contract Handshake",
-      "kind": "handshake",
-      "from_station_id": "dea-assessment-operations",
-      "to_station_id": "dea-metamodel",
-      "line_id": "integration",
-      "direction": "unidirectional",
-      "contract_summary": "Pins the OpenDEA assessment metamodel contract suite (opendea-assessment-metamodel 1.0) for the {name} instrument; resolved by the reusable Level 2 workflow against the pinned dea-metamodel release.",
-      "compatibility": "^1.0"
-    },
-    {
-      "id": "hs-opendea-assessment-metamodel-services-delivery",
-      "label": "Services Delivery Metamodel Contract Handshake",
-      "kind": "handshake",
-      "from_station_id": "dea-assessment-services-delivery",
-      "to_station_id": "dea-metamodel",
-      "line_id": "integration",
-      "direction": "unidirectional",
-      "contract_summary": "Pins the OpenDEA assessment metamodel contract suite (opendea-assessment-metamodel 1.0) for the {name} instrument; resolved by the reusable Level 2 workflow against the pinned dea-metamodel release.",
-      "compatibility": "^1.0"
-    },
-    {
-      "id": "hs-opendea-assessment-metamodel-technology",
-      "label": "Technology Metamodel Contract Handshake",
-      "kind": "handshake",
-      "from_station_id": "dea-assessment-technology",
-      "to_station_id": "dea-metamodel",
-      "line_id": "integration",
-      "direction": "unidirectional",
-      "contract_summary": "Pins the OpenDEA assessment metamodel contract suite (opendea-assessment-metamodel 1.0) for the {name} instrument; resolved by the reusable Level 2 workflow against the pinned dea-metamodel release.",
-      "compatibility": "^1.0"
-    },
-    {
       "id": "hs-scores-against-modernization",
       "label": "Modernization Scores-Against Handshake",
       "kind": "handshake",
@@ -1146,17 +927,6 @@
       "direction": "bidirectional",
       "contract_summary": "Exchanges composite model findings and operationalized assessment results between the digital transformation lines.",
       "compatibility": ">=1.0.0 <2.0.0"
-    },
-    {
-      "id": "hs-opendea-crosswalk",
-      "label": "OpenDEA DERA-L1 Handshake",
-      "kind": "handshake",
-      "from_station_id": "maturity-model-digital-transformation",
-      "to_station_id": "dea-catalog-reference-architecture",
-      "line_id": "reference-blueprint",
-      "direction": "unidirectional",
-      "contract_summary": "Crosswalks enterprise maturity profiles to OpenDEA DERA-L1 guardrails, patterns, and blueprints.",
-      "compatibility": "^1.0.0"
     }
   ]
 }

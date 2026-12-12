@@ -5,22 +5,20 @@
     "url": "https://github.com/Assessment-Models",
     "pages_url": "https://assessment-models.github.io"
   },
-  "generated_at": "2026-12-11T08:57:56Z",
-  "content_sha256": "6608763d0c330c81822cbc8646a2c760f24a1776e4b783f8a3695779c6260519",
+  "generated_at": "2026-12-12T05:20:50Z",
+  "content_sha256": "54b6bd212a4612a5e4ed92c9bd6cf2697e8f04fd262ca73f81c18c0aceb350ad",
   "summary": {
-    "total_artifacts": 21,
+    "total_artifacts": 20,
     "by_layer": {
       "governance": 1,
       "maturity-model": 10,
       "assessment-model": 4,
       "shared-capability": 4,
       "integration": 1,
-      "reference-blueprint": 1
+      "reference-blueprint": 0
     },
     "standards": [
       "AM-MODEL-REPOSITORY-STANDARD",
-      "Apache-2.0",
-      "DERA-L1",
       "ISO/IEC-33002",
       "MECE",
       "MECE-STRICT",
@@ -666,34 +664,6 @@
       "conformance_status": "external-aligned",
       "has_manifest": false,
       "updated_at": "2026-12-06T07:40:10Z"
-    },
-    {
-      "id": "dea-catalog-reference-architecture",
-      "name": "dea-catalog-reference-architecture",
-      "full_name": "technehub-labs/dea-catalog-reference-architecture",
-      "owner_type": "partner-ecosystem",
-      "layer": "reference-blueprint",
-      "architectural_concern": "Model Ecosystem Integration Architecture",
-      "description": "Digital Enterprise Reference Architecture - canonical reference model assembling all DEA framework layers into a practical delivery blueprint.",
-      "readme_excerpt": "> Canonical reference model assembling the full TechNeHub Labs DEA framework into a practical enterprise delivery blueprint. The Digital Enterprise Reference Architecture (DERA) is the synthesising L1 catalog that assembles all other DEA framework catalogs into a coherent,\u2026",
-      "html_url": "https://github.com/technehub-labs/dea-catalog-reference-architecture",
-      "default_branch": "main",
-      "version": "v0.1.0-draft",
-      "license": "Apache-2.0",
-      "primary_language": "Markdown / YAML",
-      "topics": [],
-      "standards_alignment": [
-        "Apache-2.0",
-        "DERA-L1",
-        "OpenDEA"
-      ],
-      "locales": [
-        "en"
-      ],
-      "dimensions": [],
-      "conformance_status": "external-aligned",
-      "has_manifest": false,
-      "updated_at": "2026-08-16T13:51:44Z"
     }
   ],
   "touchpoints": [
@@ -1146,17 +1116,6 @@
       "direction": "bidirectional",
       "contract_summary": "Exchanges composite model findings and operationalized assessment results between the digital transformation lines.",
       "compatibility": ">=1.0.0 <2.0.0"
-    },
-    {
-      "id": "hs-opendea-crosswalk",
-      "label": "OpenDEA DERA-L1 Handshake",
-      "kind": "handshake",
-      "from_station_id": "maturity-model-digital-transformation",
-      "to_station_id": "dea-catalog-reference-architecture",
-      "line_id": "reference-blueprint",
-      "direction": "unidirectional",
-      "contract_summary": "Crosswalks enterprise maturity profiles to OpenDEA DERA-L1 guardrails, patterns, and blueprints.",
-      "compatibility": "^1.0.0"
     }
   ]
 }

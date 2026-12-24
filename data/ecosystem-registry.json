@@ -5,8 +5,8 @@
     "url": "https://github.com/Assessment-Models",
     "pages_url": "https://assessment-models.github.io"
   },
-  "generated_at": "2026-12-24T05:12:32Z",
-  "content_sha256": "b0734985246b3c210e6bb0b55b39fb2422b01a3fcced657e7cfbdb1d438afd20",
+  "generated_at": "2026-12-24T13:25:11Z",
+  "content_sha256": "76aa7fafea684b225df29984fa413244ac15f51b48d9b6ca07ad79df970305cb",
   "summary": {
     "total_artifacts": 21,
     "by_layer": {
@@ -665,7 +665,7 @@
       "dimensions": [],
       "conformance_status": "external-aligned",
       "has_manifest": false,
-      "updated_at": "2026-12-24T02:45:57Z"
+      "updated_at": "2026-12-24T09:27:22Z"
     },
     {
       "id": "dea-catalog-reference-architecture",
